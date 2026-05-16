@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
